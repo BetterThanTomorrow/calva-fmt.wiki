@@ -9,6 +9,8 @@ The library is build using [`shadow-cljs`](http://shadow-cljs.org).
 1. `npm install`
 1. Open the project root directory in VS Code (`code .` if you have set up things like a boss)
 
+You also want to switch off Calvas auto connect feature in Settings for this Workspace.
+
 ## The dev process:
 
 1. In VS Code: *Tasks -> Run Build Task… -> Watch CLJS*. Wait for it to compile the CLJS code and start watching.
